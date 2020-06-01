@@ -2,7 +2,7 @@
 ------
 
 * [군인 정보](https://github.com/bokdoll/thecamp/wiki/%EA%B5%B0%EC%9D%B8-%EC%A0%95%EB%B3%B4)
-* 공지 사항
-* 국방 일보
-* 이벤트
+* [공지 사항](https://github.com/bokdoll/thecamp/wiki/%F0%9F%93%8C%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
+* [국방 일보](https://github.com/bokdoll/thecamp/wiki/%F0%9F%93%8C%EA%B5%AD%EB%B0%A9%EC%9D%BC%EB%B3%B4)
+* [이벤트](https://github.com/bokdoll/thecamp/wiki/%F0%9F%8E%89%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 * [마이페이지](https://github.com/bokdoll/thecamp/wiki/%EB%A7%88%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%A7%80/_edit)
